@@ -1,0 +1,154 @@
+{
+  "split_ground": true,
+  "ground_directions": {
+    "VEE": "up"
+  },
+  "ground_offsets": {
+    "XSC1:1": [0, 45],
+    "XSC1:3": [36, 45]
+  },
+  "ground_elbows": {
+    "XSC1:3": "hv"
+  },
+  "components": {
+    "VCC": {
+      "orientation": "native",
+      "pin_at": {"pin_index": 0, "x": 72, "y": 162},
+      "label_offsets": {
+        "CIITSymTextCompName": [24, -9],
+        "CIITSymTextCompValue": [24, 9]
+      },
+      "label_align": "0"
+    },
+    "VEE": {
+      "orientation": "horizontal-flip",
+      "pin_at": {"pin_index": 0, "x": 72, "y": 540},
+      "label_offsets": {
+        "CIITSymTextCompName": [24, -9],
+        "CIITSymTextCompValue": [24, 9]
+      },
+      "label_align": "0"
+    },
+    "VIN": {
+      "orientation": "native",
+      "pin_at": {"pin_index": 0, "x": 171, "y": 315}
+    },
+    "U1": {
+      "orientation": "mirror-y",
+      "pin_at": {"pin_index": 4, "x": 387, "y": 333},
+      "label_offsets": {
+        "CIITSymTextCompName": [0, -54],
+        "CIITSymTextCompValue": [0, 54]
+      }
+    },
+    "RG": {
+      "orientation": "vertical",
+      "pin_at": {"pin_index": 0, "x": 243, "y": 414},
+      "label_offsets": {
+        "CIITSymTextCompName": [-18, -9],
+        "CIITSymTextCompValue": [-18, 9]
+      },
+      "label_align": "2"
+    },
+    "RF": {
+      "orientation": "horizontal-flip",
+      "pin_at": {"pin_index": 1, "x": 360, "y": 576}
+    },
+    "RDRV": {
+      "orientation": "native",
+      "pin_at": {"pin_index": 0, "x": 468, "y": 333}
+    },
+    "RB1": {
+      "orientation": "vertical",
+      "pin_at": {"pin_index": 0, "x": 549, "y": 126}
+    },
+    "D1": {
+      "orientation": "native",
+      "pin_at": {"pin_index": 0, "x": 549, "y": 225}
+    },
+    "D2": {
+      "orientation": "native",
+      "pin_at": {"pin_index": 0, "x": 549, "y": 387}
+    },
+    "RB2": {
+      "orientation": "vertical",
+      "pin_at": {"pin_index": 0, "x": 549, "y": 495}
+    },
+    "Q1": {
+      "orientation": "native",
+      "pin_at": {"pin_index": 1, "x": 675, "y": 207},
+      "label_offsets": {
+        "CIITSymTextCompName": [36, -9],
+        "CIITSymTextCompValue": [36, 9]
+      },
+      "label_align": "0"
+    },
+    "RE1": {
+      "orientation": "vertical",
+      "pin_at": {"pin_index": 0, "x": 702, "y": 270}
+    },
+    "RE2": {
+      "orientation": "vertical",
+      "pin_at": {"pin_index": 0, "x": 702, "y": 351}
+    },
+    "Q2": {
+      "orientation": "mirror-y",
+      "pin_at": {"pin_index": 1, "x": 675, "y": 459},
+      "label_offsets": {
+        "CIITSymTextCompName": [36, -9],
+        "CIITSymTextCompValue": [36, 9]
+      },
+      "label_align": "0"
+    },
+    "RLOAD": {
+      "orientation": "vertical",
+      "pin_at": {"pin_index": 0, "x": 855, "y": 360}
+    },
+    "XSC1": {
+      "orientation": "native",
+      "pos": [900, 144]
+    }
+  },
+  "routes": {
+    "vcc": {"type": "hbus", "y": 63},
+    "vee": {"type": "hbus", "y": 639},
+    "in": {
+      "type": "tap",
+      "point": [207, 315],
+      "elbows": {
+        "XSC1": {
+          "waypoints": [[918, 243], [891, 243], [891, 27], [207, 27]]
+        }
+      }
+    },
+    "op_out": {"type": "direct", "elbow": "hv"},
+    "b1": {"type": "tap", "point": [549, 207]},
+    "drv": {"type": "tap", "point": [549, 333]},
+    "b2": {"type": "tap", "point": [549, 459]},
+    "fb": {
+      "type": "tap",
+      "point": [279, 351],
+      "elbows": {
+        "RG": {"elbow": "vh"},
+        "RF": {"elbow": "hv", "via_x": 279}
+      }
+    },
+    "out": {
+      "type": "multi_tap",
+      "taps": [
+        {"point": [702, 333], "refs": ["RE1", "RE2"]},
+        {"point": [783, 333], "refs": ["RF"]},
+        {"point": [855, 333], "refs": ["RLOAD", "XSC1"]}
+      ],
+      "elbows": {
+        "RF": {"elbow": "hv"},
+        "XSC1": {"elbow": "vh"}
+      }
+    }
+  },
+  "probe_anchors": {
+    "in": [252, 315],
+    "op_out": [423, 333],
+    "out": [819, 333]
+  }
+}

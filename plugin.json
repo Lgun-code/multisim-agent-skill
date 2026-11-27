@@ -1,0 +1,11 @@
+{
+  "name": "multisim",
+  "displayName": "NI Multisim Analog Automation",
+  "version": "1.0.0",
+  "description": "Version-adaptive NI Multisim analog circuit design, offline ngspice pre-verification, clean schematic generation, virtual instruments, and 32-bit COM simulation acceptance skills.",
+  "suggestedPrompts": [
+    "Probe my local NI Multisim version and initialize local component templates",
+    "Design and verify a 12V single-supply BJT common-emitter amplifier with Bode plot",
+    "Design a Class-AB audio amplifier with dual-channel oscilloscope and clean layout"
+  ]
+}

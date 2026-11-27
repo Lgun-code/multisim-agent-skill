@@ -1,0 +1,29 @@
+# Python / environments
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Local Multisim runtime artifacts & extracted user templates
+cache/
+tools/
+upstream/
+projects/
+archive/
+*.ms14
+*.ms13
+*.ms12
+*.sqlite
+*.sqlite3
+*.sqlite.tmp
+*.db
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

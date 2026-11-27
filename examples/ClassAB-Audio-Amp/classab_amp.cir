@@ -1,0 +1,19 @@
+* Class-AB Complementary Push-Pull Audio Amplifier (LM324AJ + 2N3904/2N3906)
+VCC vcc 0 DC 12
+VEE vee 0 DC -12
+VIN in 0 DC 0 AC 1 SIN(0 0.5 1k)
+XU1 in fb vee vcc op_out LM324AJ
+RF out fb 30k
+RG fb 0 10k
+RDRV op_out drv 100
+RB1 vcc b1 2.2k
+D1 b1 drv D1N4001GP
+D2 drv b2 D1N4001GP
+RB2 b2 vee 2.2k
+Q1 vcc b1 e1 2N3904
+Q2 vee b2 e2 2N3906
+RE1 e1 out 10
+RE2 out e2 10
+RLOAD out 0 100
+XSC1 in 0 out 0 nc_extp nc_extn OSCILLOSCOPE
+.end

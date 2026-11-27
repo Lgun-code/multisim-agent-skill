@@ -1,0 +1,10 @@
+{
+  "title": "Class-AB Complementary Push-Pull Audio Amplifier Verification",
+  "requirements": [
+    {"id": "dc_offset", "metric": "op.nodes.out", "operator": "between", "min": -0.1, "max": 0.1},
+    {"id": "ac_gain_1k", "metric": "ac.gain_1khz", "operator": "approximately", "target": 4.0, "tolerance_percent": 5.0},
+    {"id": "bandwidth_fh", "metric": "ac.f_high_3db_hz", "operator": "at_least", "target": 20000.0},
+    {"id": "tran_vpp", "metric": "tran.vpp", "operator": "approximately", "target": 4.0, "tolerance_percent": 8.0},
+    {"id": "tran_thd", "metric": "tran.thd_percent", "operator": "at_most", "target": 1.5}
+  ]
+}
